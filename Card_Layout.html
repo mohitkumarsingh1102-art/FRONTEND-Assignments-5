@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Card Layout</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        padding: 30px;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      h1 {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      /* --Desktop: 3 cards in one row-- */
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      .card {
+        width: calc(33.33% - 14px);
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        overflow: hidden;
+      }
+      .card img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+      }
+      .card-body {
+        padding: 15px;
+      }
+      .card-body h2 {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+      .card-body p {
+        font-size: 14px;
+        color: #555;
+        line-height: 1.5;
+        margin-bottom: 15px;
+      }
+      .card-body button {
+        background-color: #2a6fdb;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      .card-body button:hover {
+        background-color: #1b4fa0;
+      }
+
+      /* --Tablet: 2 cards per row-- */
+
+      @media (max-width: 992px) {
+        .card {
+          width: calc(50% - 10px);
+        }
+      }
+
+      /* Mobile: 1 card per row */
+
+      @media (max-width: 600px) {
+        body {
+          padding: 15px;
+        }
+        .card {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Our Cards</h1>
+
+    <div class="container">
+
+
+      <div class="card">
+        <img src="forest.avif" alt="Forest" />
+        <div class="card-body">
+          <h2>Forest</h2>
+          <p>
+            Forests are the largest terrestrial ecosystems of Earth by area, and
+            are found around the globe.Forests account for 75% of the gross
+            primary production of the Earth's biosphere, and contain 80% of the
+            Earth's plant biomass.
+          </p>
+          <button>Read More</button>
+        </div>
+      </div>
+
+
+      <div class="card">
+        <img src="desk.avif" alt="Desk" />
+        <div class="card-body">
+          <h2>Desk</h2>
+          <p>
+            A desk or bureau is a piece of furniture with a flat table-style
+            work surface used in a school, office, home or the like for
+            academic, professional or domestic activities such as reading,
+            writing, or using equipment such as a computer.
+          </p>
+          <button>Read More</button>
+        </div>
+      </div>
+
+
+      <div class="card">
+        <img src="mug.avif" alt="Mug" />
+        <div class="card-body">
+          <h2>Coffee Mug</h2>
+          <p>
+            A mug is a type of cup, a drinking vessel usually intended for
+            hot drinks such as coffee, hot chocolate, or tea. Mugs have handles
+            and usually hold a larger amount of fluid than other types of cups
+            such as teacups or coffee cups.
+          </p>
+          <button>Read More</button>
+        </div>
+      </div>
+
+
+    </div>
+
+  </body>
+</html>
